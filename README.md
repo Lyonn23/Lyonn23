@@ -4,7 +4,7 @@
 
 ### Estudiante de Ingeniería de Software · Desarrollador · Productor Audiovisual
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=550&lines=Software+Engineering+Student;Desarrollador+Front-End;Fot%C3%B3grafo+%26+Productor+Audiovisual;Fundador+de+EDEN+%F0%9F%A6%8B" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&pause=1000&color=F75C7E&center=true&vCenter=true&width=550&lines=Software+Engineering+Student;Desarrollador+Front-End;Fot%C3%B3grafo+%26+Productor+Audiovisual;Editor+%F0%9F%A6%8B" alt="Typing SVG" />
 
 <br>
 
